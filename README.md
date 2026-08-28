@@ -226,3 +226,40 @@ The project has been verified using:
 - Enrollment capacity tests
 - Enrollment lifecycle tests
 - Authentication and OTP tests
+
+
+---
+
+## Evaluation
+
+Clone the repository and install dependencies:
+
+```bash
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+
+Apply migrations:
+
+python3 manage.py migrate
+
+Run the automated tests:
+
+python3 manage.py test
+
+Start the API:
+
+python3 manage.py runserver
+
+The automated test suite covers authentication, OTP behavior, role restrictions, event ownership, enrollment, cancellation/re-enrollment, and capacity enforcement.
+
+The API can be tested using Postman against:
+
+http://127.0.0.1:8000/api/
+
+### Do this now
+
+Open:
+
+```bash
+nano README.md
